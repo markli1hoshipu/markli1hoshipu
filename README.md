@@ -7,7 +7,7 @@ My research asks how robots can learn from their own failures: coding agents tha
 **Highlights**
 - 1st place, BEHAVIOR Challenge at CoRL 2026 (Team The North Star)
 - Best Paper Award (oral), ECCV 2026 Workshop on Agent in World ([RoboHarness](https://arxiv.org/abs/2607.18060))
-- [Self-CriTeach](https://markli1hoshipu.github.io/Plan_LLM/) (ICML 2026), Agentic Adversarial Harness (CoRL 2026 LBR), [Distracted Robot](https://arxiv.org/abs/2511.22780) and [NICE](https://arxiv.org/abs/2511.22777) (ICRA 2026)
+- [RoboHarness](https://arxiv.org/abs/2607.18060) and [Spatial Grafting](https://arxiv.org/abs/2609.35249) (ICLR 2027), [Self-CriTeach](https://markli1hoshipu.github.io/Plan_LLM/) (ICML 2026), Agentic Adversarial Harness (CoRL 2026 LBR), [Distracted Robot](https://arxiv.org/abs/2511.22780) and [NICE](https://arxiv.org/abs/2511.22777) (ICRA 2026)
 
 I am applying to master's and PhD programs for Fall 2027.
 
